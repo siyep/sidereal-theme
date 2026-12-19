@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--ds:inject-->
+    <title>星汉巡天 · Sidereal</title>
+    <script>
+      (() => {
+        const root = document.documentElement;
+        // ds:inject applies the resolved site and visitor preference synchronously.
+        root.dataset.sky = root.dataset.colorMode ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      })();
+    </script>
+    <style>html{background:#f3efe7;color-scheme:light}html[data-sky=dark]{background:#0c0b09;color-scheme:dark}</style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

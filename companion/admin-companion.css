@@ -1,0 +1,25 @@
+/* Optional, admin only. Scope by setting data-sidereal-admin on the admin root.
+   Use relative URLs beside this file or replace with your static asset URLs. */
+[data-sidereal-admin] {
+  --sky-wall: url("./ivory.webp");
+  --sky-glass: rgb(252 249 241 / 78%);
+  --sky-trim: rgb(116 72 9 / 24%);
+  --sky-text: #312919;
+  background: #f3efe7 var(--sky-wall) center/cover fixed;
+}
+[data-sidereal-admin][data-color-mode="dark"],
+.dark [data-sidereal-admin],
+[data-sidereal-admin].dark {
+  --sky-wall: url("./carbon.webp");
+  --sky-glass: rgb(16 15 13 / 78%);
+  --sky-trim: rgb(226 193 129 / 24%);
+  --sky-text: #f7efdc;
+  background-color: #0c0b09;
+}
+[data-sidereal-admin] :is(.card, .panel, .sidebar, [data-sidereal-glass]) {
+  color: var(--sky-text);
+  border: 1px solid var(--sky-trim);
+  background: var(--sky-glass);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "eco": {
+      "type": "boolean",
+      "title": "节能观测（静止流星与核球）",
+      "default": false
+    },
+    "meteors": { "type": "boolean", "title": "吞吐联动流星", "default": true },
+    "glass": { "type": "boolean", "title": "导航磨砂玻璃", "default": true },
+    "plates": {
+      "type": "string",
+      "title": "默认视图",
+      "enum": ["panel", "plates", "rows"],
+      "default": "plates"
+    },
+    "expiry": { "type": "boolean", "title": "显示到期提醒", "default": true }
+  }
+}
